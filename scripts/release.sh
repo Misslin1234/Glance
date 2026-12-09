@@ -10,6 +10,9 @@ set -euo pipefail
 #
 # 本地无公证预演（仅构建并打包 DMG）：
 #   ./scripts/release.sh --skip-notarize
+#
+# 公开开源无个人证书打包（ad-hoc 签名，仅打包不公证）：
+#   ./scripts/release.sh --ad-hoc
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DIST_DIR="${DIST_DIR:-$ROOT_DIR/dist}"
@@ -17,10 +20,15 @@ ARCHIVE_PATH="$DIST_DIR/Glance.xcarchive"
 EXPORT_DIR="$DIST_DIR/export"
 STAGE_DIR="$DIST_DIR/dmg-stage"
 SKIP_NOTARIZE=false
+AD_HOC=false
 
 for arg in "$@"; do
   case "$arg" in
     --skip-notarize) SKIP_NOTARIZE=true ;;
+    --ad-hoc)
+      AD_HOC=true
+      SKIP_NOTARIZE=true
+      ;;
     *)
       echo "未知参数: $arg" >&2
       exit 1
@@ -41,18 +49,27 @@ BUILD_ARGS=(
   -destination 'generic/platform=macOS'
   -archivePath "$ARCHIVE_PATH"
   SWIFT_STRICT_CONCURRENCY=complete
-  ENABLE_HARDENED_RUNTIME=YES
   DEBUG_INFORMATION_FORMAT=dwarf-with-dsym
 )
 
-if [[ -n "${DEVELOPMENT_TEAM:-}" ]]; then
-  BUILD_ARGS+=("DEVELOPMENT_TEAM=${DEVELOPMENT_TEAM}")
-fi
-if [[ -n "${DEVELOPER_ID_APPLICATION:-}" ]]; then
-  BUILD_ARGS+=("CODE_SIGN_STYLE=Manual" "CODE_SIGN_IDENTITY=${DEVELOPER_ID_APPLICATION}")
+if [[ "$AD_HOC" == true ]]; then
+  BUILD_ARGS+=(
+    "CODE_SIGN_STYLE=Manual"
+    "CODE_SIGN_IDENTITY=-"
+    "DEVELOPMENT_TEAM="
+    "ENABLE_HARDENED_RUNTIME=NO"
+  )
+else
+  BUILD_ARGS+=("ENABLE_HARDENED_RUNTIME=YES")
+  if [[ -n "${DEVELOPMENT_TEAM:-}" ]]; then
+    BUILD_ARGS+=("DEVELOPMENT_TEAM=${DEVELOPMENT_TEAM}")
+  fi
+  if [[ -n "${DEVELOPER_ID_APPLICATION:-}" ]]; then
+    BUILD_ARGS+=("CODE_SIGN_STYLE=Manual" "CODE_SIGN_IDENTITY=${DEVELOPER_ID_APPLICATION}")
+  fi
 fi
 
-echo "==> Archiving Glance (Release, arm64, Hardened Runtime)..."
+echo "==> Archiving Glance (Release, arm64)..."
 xcodebuild archive "${BUILD_ARGS[@]}"
 
 APP_PATH="$ARCHIVE_PATH/Products/Applications/Glance.app"
@@ -67,10 +84,13 @@ VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP_
 BUILD="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP_PATH/Contents/Info.plist")"
 ARTIFACT_BASENAME="Glance-${VERSION}-b${BUILD}-arm64"
 
-cp -R "$APP_PATH" "$EXPORT_DIR/Glance.app"
+ditto "$APP_PATH" "$EXPORT_DIR/Glance.app"
 APP_EXPORT="$EXPORT_DIR/Glance.app"
 
-if [[ -n "${DEVELOPER_ID_APPLICATION:-}" ]]; then
+if [[ "$AD_HOC" == true ]]; then
+  echo "==> Signing with ad-hoc identity (no personal certificate)..."
+  codesign --force --deep --sign - "$APP_EXPORT"
+elif [[ -n "${DEVELOPER_ID_APPLICATION:-}" ]]; then
   echo "==> Re-signing with Developer ID + Hardened Runtime + Timestamp..."
   codesign --force --deep --options runtime --timestamp \
     --entitlements "$ROOT_DIR/Config/Glance.entitlements" \
@@ -80,7 +100,12 @@ fi
 
 echo "==> Verifying code signature..."
 codesign --verify --deep --strict --verbose=2 "$APP_EXPORT"
-codesign -dvv "$APP_EXPORT" 2>&1 | grep -E "Authority=|Flags=|TeamIdentifier=" || true
+SIGN_INFO="$(codesign -dvv "$APP_EXPORT" 2>&1)"
+echo "$SIGN_INFO" | grep -E "Authority=|Flags=|Signature=|TeamIdentifier=" || true
+if [[ "$AD_HOC" == true ]] && echo "$SIGN_INFO" | grep -q "^Authority="; then
+  echo "ad-hoc 打包不得携带个人签名证书 Authority" >&2
+  exit 1
+fi
 
 if [[ -d "$DSYM_PATH" ]]; then
   echo "==> Archiving dSYM..."
@@ -88,7 +113,7 @@ if [[ -d "$DSYM_PATH" ]]; then
 fi
 
 echo "==> Creating DMG..."
-cp -R "$APP_EXPORT" "$STAGE_DIR/Glance.app"
+ditto "$APP_EXPORT" "$STAGE_DIR/Glance.app"
 ln -s /Applications "$STAGE_DIR/Applications"
 DMG_PATH="$DIST_DIR/${ARTIFACT_BASENAME}.dmg"
 hdiutil create -volname "Glance ${VERSION}" \

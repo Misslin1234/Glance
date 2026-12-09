@@ -42,7 +42,17 @@ Glance 是一款 macOS 原生划词翻译、离线查词与大模型解释工具
 
 ### 系统要求
 - macOS 26.0 或更高版本（Apple Silicon `arm64`）
-- 从源码构建需要 Xcode 26 或更高版本
+
+### 下载安装包（推荐，无需 Xcode）
+1. 前往 [GitHub Releases](https://github.com/Misslin1234/Glance/releases/latest) 下载最新的 `Glance-*-arm64.dmg`。
+2. 打开 `.dmg`，将 `Glance.app` 拖入 `Applications` 文件夹。
+3. 当前开源安装包使用 ad-hoc 签名，未经 Apple 公证。首次启动前请在终端执行一次放行命令：
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Glance.app
+```
+
+4. 启动 Glance 并按引导授予所需权限。如果后续覆盖更新 ad-hoc 版本后划词无反应，请在 **系统设置 → 隐私与安全性 → 辅助功能** 中移除并重新勾选 Glance。
 
 ### 权限说明
 
@@ -59,6 +69,8 @@ Glance 是一款 macOS 原生划词翻译、离线查词与大模型解释工具
 3. 点击 **测试连接** 验证配置，确认无误后点击 **保存** 并设为默认方案。
 
 ## 从源码构建与测试
+
+如果你需要修改代码、运行测试或用自己的 Apple Development 证书签名（避免本地反复重编后重新勾选权限），需要安装 Xcode 26 或更高版本。
 
 ### 签名配置
 项目默认在 [Config/Signing.xcconfig](Config/Signing.xcconfig) 使用 ad-hoc 签名，克隆仓库后无需 Apple Developer 账号即可直接编译和测试。
@@ -92,17 +104,21 @@ xcodebuild build \
   SWIFT_STRICT_CONCURRENCY=complete
 ```
 
-### 签名、公证与 DMG 打包
-发布签名安装包可使用 [scripts/release.sh](scripts/release.sh)：
+### 打包 DMG 与公证
+发布安装包可使用 [scripts/release.sh](scripts/release.sh)：
 
 ```sh
+# 无需 Apple Developer 证书，打包 ad-hoc 签名 DMG
+./scripts/release.sh --ad-hoc
+
+# 使用 Developer ID 签名、Apple 公证并打包 DMG
 DEVELOPER_ID_APPLICATION="Developer ID Application: Your Name (TEAMID)" \
 DEVELOPMENT_TEAM="TEAMID" \
 NOTARY_KEYCHAIN_PROFILE="glance-notary" \
 ./scripts/release.sh
 ```
 
-本地仅生成未公证 DMG 时可传入 `--skip-notarize`。
+本地使用个人证书仅生成未公证 DMG 时可传入 `--skip-notarize`。推送 `v*` 标签（例如 `v0.1.0`）时，[.github/workflows/release.yml](.github/workflows/release.yml) 会自动构建 ad-hoc 签名 DMG 并发布到 GitHub Releases。
 
 ## 许可证与第三方致谢
 

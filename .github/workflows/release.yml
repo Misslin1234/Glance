@@ -1,0 +1,75 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: macos-26
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Build ad-hoc DMG and checksums
+        env:
+          DIST_DIR: "${{ runner.temp }}/glance-dist"
+        run: |
+          bash -n scripts/release.sh
+          ./scripts/release.sh --ad-hoc
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: "${{ github.token }}"
+          DIST_DIR: "${{ runner.temp }}/glance-dist"
+          TAG_NAME: "${{ github.ref_name }}"
+        run: |
+          shopt -s nullglob
+          DMG_FILES=("$DIST_DIR"/Glance-*-arm64.dmg)
+          SHA_FILES=("$DIST_DIR"/Glance-*-arm64.sha256)
+          DSYM_FILES=("$DIST_DIR"/Glance-*-arm64.dSYM.zip)
+          test "${#DMG_FILES[@]}" -eq 1
+          test "${#SHA_FILES[@]}" -eq 1
+          DMG_FILE="${DMG_FILES[0]}"
+          SHA_FILE="${SHA_FILES[0]}"
+
+          NOTES_FILE="${RUNNER_TEMP}/release-notes.md"
+          cat > "$NOTES_FILE" <<EOF
+          ## 安装方式（无需 Xcode）
+
+          系统要求：macOS 26.0 或更高版本（Apple Silicon \`arm64\`）。
+
+          1. 下载下方 \`$(basename "$DMG_FILE")\` 并打开，将 **Glance.app** 拖入 **Applications** 文件夹。
+          2. 当前开源安装包采用无个人证书的 ad-hoc 签名，未经 Apple 公证。首次打开前请在终端执行一次放行命令：
+             \`\`\`sh
+             xattr -dr com.apple.quarantine /Applications/Glance.app
+             \`\`\`
+          3. 启动 Glance，按引导授予 **辅助功能** 权限（截图取词需额外授予 **屏幕录制** 权限）。覆盖升级 ad-hoc 版本后如遇划词无反应，请在「系统设置 → 隐私与安全性 → 辅助功能」中移除并重新勾选 Glance。
+
+          ## 校验和
+
+          \`\`\`text
+          $(cat "$SHA_FILE")
+          \`\`\`
+          EOF
+
+          ASSETS=("$DMG_FILE" "$SHA_FILE")
+          if [[ "${#DSYM_FILES[@]}" -gt 0 ]]; then
+            ASSETS+=("${DSYM_FILES[0]}")
+          fi
+
+          if gh release view "$TAG_NAME" >/dev/null 2>&1; then
+            gh release upload "$TAG_NAME" "${ASSETS[@]}" --clobber
+            gh release edit "$TAG_NAME" --notes-file "$NOTES_FILE"
+          else
+            gh release create "$TAG_NAME" "${ASSETS[@]}" \
+              --verify-tag \
+              --title "Glance ${TAG_NAME}" \
+              --notes-file "$NOTES_FILE"
+          fi
