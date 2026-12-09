@@ -1,0 +1,13 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+.swiftpm/
+.zcode/
+.audit/
+.pi/
+dist/
+__pycache__/
+Config/LocalSigning.xcconfig

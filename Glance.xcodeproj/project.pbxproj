@@ -1,0 +1,1310 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A11400000000000000000001 /* ScreenshotTextRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000002 /* ScreenshotTextRecognizer.swift */; };
+		A11400000000000000000003 /* TranslationPanelChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000004 /* TranslationPanelChrome.swift */; };
+		A11400000000000000000005 /* AppAppearanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000006 /* AppAppearanceTests.swift */; };
+		A11400000000000000000007 /* SettingsStoreProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000008 /* SettingsStoreProviderTests.swift */; };
+		A11400000000000000000009 /* SettingsWindowViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1140000000000000000000A /* SettingsWindowViewTests.swift */; };
+		A1140000000000000000000B /* SettingsDropdownTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1140000000000000000000C /* SettingsDropdownTests.swift */; };
+		A1140000000000000000000D /* PanelDictionaryPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1140000000000000000000E /* PanelDictionaryPresentationTests.swift */; };
+		A1140000000000000000000F /* ScreenshotTextRecognizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000010 /* ScreenshotTextRecognizerTests.swift */; };
+		A11400000000000000000011 /* TranslationSessionDictionaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000012 /* TranslationSessionDictionaryTests.swift */; };
+		A11400000000000000000013 /* TranslationPanelScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11400000000000000000014 /* TranslationPanelScreenshotTests.swift */; };
+		C07500000000000000000001 /* AXCaptureExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07500000000000000000002 /* AXCaptureExecutor.swift */; };
+		D720B18F8C004132A679D802 /* AccessibilitySelectionReaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D720B18F8C004132A679D801 /* AccessibilitySelectionReaderTests.swift */; };
+		C0DE00000000000000000043 /* StreamExecution.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000042 /* StreamExecution.swift */; };
+		C0DE00000000000000000041 /* StreamExecutionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000040 /* StreamExecutionTests.swift */; };
+		D10000000000000000000002 /* TranslationEngineModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000001 /* TranslationEngineModels.swift */; };
+		D10000000000000000000004 /* SessionTranslationCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000003 /* SessionTranslationCache.swift */; };
+		D10000000000000000000006 /* TranslationTiming.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000005 /* TranslationTiming.swift */; };
+		D10000000000000000000008 /* SessionTranslationCacheTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10000000000000000000007 /* SessionTranslationCacheTests.swift */; };
+		D20000000000000000000002 /* SystemTranslationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000001 /* SystemTranslationEngine.swift */; };
+		D20000000000000000000004 /* TranslationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000003 /* TranslationEngine.swift */; };
+		D20000000000000000000008 /* SystemTranslationDownloadHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000007 /* SystemTranslationDownloadHost.swift */; };
+		D20000000000000000000006 /* TranslationEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000005 /* TranslationEngineTests.swift */; };
+		D40000000000000000000002 /* SettingsSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40000000000000000000001 /* SettingsSession.swift */; };
+		D40000000000000000000004 /* SettingsSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40000000000000000000003 /* SettingsSessionTests.swift */; };
+		D30000000000000000000002 /* LRUCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30000000000000000000001 /* LRUCache.swift */; };
+		D30000000000000000000004 /* ThinkingPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30000000000000000000003 /* ThinkingPolicy.swift */; };
+		D30000000000000000000006 /* SpeculativePrefetchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30000000000000000000005 /* SpeculativePrefetchStore.swift */; };
+		C0DE00000000000000000019 /* PanelExecutionModuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0000000000000000001A /* PanelExecutionModuleTests.swift */; };
+		C0DE00000000000000000017 /* PanelExecutionModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000018 /* PanelExecutionModule.swift */; };
+		C0DE00000000000000000015 /* PanelReplacementModuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000016 /* PanelReplacementModuleTests.swift */; };
+		C0DE00000000000000000013 /* PanelReplacementModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000014 /* PanelReplacementModule.swift */; };
+		C0DE00000000000000000011 /* ClipboardLoanAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000012 /* ClipboardLoanAccess.swift */; };
+		C0DE00000000000000000009 /* ProviderEditorStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0000000000000000000A /* ProviderEditorStateTests.swift */; };
+		C0DE00000000000000000006 /* ProviderSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000008 /* ProviderSettingsView.swift */; };
+		C0DE00000000000000000051 /* SettingsNavigationRail.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000050 /* SettingsNavigationRail.swift */; };
+		C0DE00000000000000000005 /* ProviderEditorState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000007 /* ProviderEditorState.swift */; };
+		C0DE00000000000000000003 /* PanelScrollFollowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000004 /* PanelScrollFollowTests.swift */; };
+		C0DE00000000000000000001 /* PanelScrollFollow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000002 /* PanelScrollFollow.swift */; };
+		1A0000000000000000000020 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000030 /* AppState.swift */; };
+		1A0000000000000000000021 /* GlanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000031 /* GlanceApp.swift */; };
+		1A0000000000000000000022 /* MenuContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000032 /* MenuContent.swift */; };
+		1A0000000000000000000023 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000033 /* SettingsView.swift */; };
+		1A0000000000000000000136 /* PanelSizingModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000134 /* PanelSizingModule.swift */; };
+		C0DE00000000000000000031 /* AppAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE00000000000000000030 /* AppAppearance.swift */; };
+		1A0000000000000000000151 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000150 /* DesignTokens.swift */; };
+		1A0000000000000000000188 /* PanelControlStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000187 /* PanelControlStyle.swift */; };
+		1A0000000000000000000190 /* StreamingWaitLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000189 /* StreamingWaitLabel.swift */; };
+		1A0000000000000000000192 /* OpticalSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000191 /* OpticalSurface.swift */; };
+		6800000000000000000000B1 /* SettingsControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A1 /* SettingsControls.swift */; };
+		6800000000000000000000B2 /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A2 /* FloatingPanel.swift */; };
+		6800000000000000000000B3 /* PanelSpeechController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A3 /* PanelSpeechController.swift */; };
+		6800000000000000000000B4 /* TranslationPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A4 /* TranslationPanelView.swift */; };
+		6800000000000000000000B5 /* FavoriteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A5 /* FavoriteStore.swift */; };
+		6800000000000000000000B6 /* FavoritesWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A6 /* FavoritesWindow.swift */; };
+		6800000000000000000000E2 /* FavoritesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000D2 /* FavoritesTests.swift */; };
+		6800000000000000000000B7 /* InputTranslationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A7 /* InputTranslationController.swift */; };
+		6800000000000000000000B8 /* InputTranslationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000A8 /* InputTranslationView.swift */; };
+		6800000000000000000000E3 /* InputTranslationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000D3 /* InputTranslationTests.swift */; };
+		6800000000000000000000E1 /* PanelSpeechControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800000000000000000000D1 /* PanelSpeechControllerTests.swift */; };
+		1A0000000000000000000137 /* PanelSizingModuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000135 /* PanelSizingModuleTests.swift */; };
+		1A0000000000000000000154 /* PanelPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000153 /* PanelPresentation.swift */; };
+		1A0000000000000000000156 /* PanelPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000155 /* PanelPresentationTests.swift */; };
+		1A0000000000000000000157 /* ReadEligibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000158 /* ReadEligibility.swift */; };
+		1A0000000000000000000159 /* ReadEligibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000015A /* ReadEligibilityTests.swift */; };
+		1A000000000000000000015B /* PanelAssembly.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000015C /* PanelAssembly.swift */; };
+		1A000000000000000000015D /* PanelEntryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000015E /* PanelEntryTests.swift */; };
+		1A0000000000000000000163 /* TargetResolution.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000164 /* TargetResolution.swift */; };
+		1A0000000000000000000165 /* TargetResolutionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000166 /* TargetResolutionTests.swift */; };
+		1A0000000000000000000139 /* CaptureResultPanelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000138 /* CaptureResultPanelTests.swift */; };
+		1A0000000000000000000024 /* AppStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000034 /* AppStateTests.swift */; };
+		1A0000000000000000000040 /* LLMSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000050 /* LLMSettings.swift */; };
+		1A0000000000000000000041 /* LLMError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000051 /* LLMError.swift */; };
+		1A0000000000000000000042 /* SSEParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000052 /* SSEParser.swift */; };
+		1A0000000000000000000043 /* SSETransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000053 /* SSETransport.swift */; };
+		1A0000000000000000000044 /* OpenAIStreamClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000054 /* OpenAIStreamClient.swift */; };
+		1A0000000000000000000045 /* AnthropicStreamClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000055 /* AnthropicStreamClient.swift */; };
+		1A0000000000000000000046 /* TranslationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000056 /* TranslationService.swift */; };
+		1A0000000000000000000174 /* GlossarySelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000173 /* GlossarySelection.swift */; };
+		1A0000000000000000000176 /* MarkdownProse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000175 /* MarkdownProse.swift */; };
+		1A000000000000000000017C /* APIProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000017B /* APIProtocol.swift */; };
+		1A000000000000000000017E /* ProviderProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000017D /* ProviderProfile.swift */; };
+		1A0000000000000000000180 /* Languages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000017F /* Languages.swift */; };
+		1A0000000000000000000182 /* LocalLanguageDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000181 /* LocalLanguageDetector.swift */; };
+		1A0000000000000000000184 /* ReadingTextSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000183 /* ReadingTextSize.swift */; };
+		1A0000000000000000000186 /* Glossary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000185 /* Glossary.swift */; };
+		1A0000000000000000000047 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000057 /* KeychainStore.swift */; };
+		1A0000000000000000000048 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000058 /* SettingsStore.swift */; };
+		1A0000000000000000000064 /* SelectionGestureRecognizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000CE /* SelectionGestureRecognizerTests.swift */; };
+		1A0000000000000000000065 /* HintBarGeometryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000CF /* HintBarGeometryTests.swift */; };
+		1A0000000000000000000066 /* HintBarCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000D0 /* HintBarCoordinatorTests.swift */; };
+		1A0000000000000000000067 /* XCTestCase+WaitUntil.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000D1 /* XCTestCase+WaitUntil.swift */; };
+		1A000000000000000000013A /* XCTestCase+SoleInstanceGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000D2 /* XCTestCase+SoleInstanceGuard.swift */; };
+		1A0000000000000000000070 /* URLProtocolStub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000080 /* URLProtocolStub.swift */; };
+		1A0000000000000000000071 /* SSEParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000081 /* SSEParserTests.swift */; };
+		1A0000000000000000000072 /* OpenAIStreamClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000082 /* OpenAIStreamClientTests.swift */; };
+		1A0000000000000000000073 /* AnthropicStreamClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000083 /* AnthropicStreamClientTests.swift */; };
+		1A0000000000000000000074 /* LLMSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000084 /* LLMSettingsTests.swift */; };
+		1A0000000000000000000075 /* TranslationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000085 /* TranslationServiceTests.swift */; };
+		1A0000000000000000000076 /* KeychainStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000086 /* KeychainStoreTests.swift */; };
+		1A0000000000000000000077 /* SettingsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000087 /* SettingsStoreTests.swift */; };
+		1A0000000000000000000090 /* Hotkey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B0 /* Hotkey.swift */; };
+		1A0000000000000000000091 /* HotkeyCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B1 /* HotkeyCenter.swift */; };
+		1A0000000000000000000092 /* CaptureModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B2 /* CaptureModels.swift */; };
+		1A0000000000000000000143 /* CaptureTimingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000D4 /* CaptureTimingTests.swift */; };
+		1A0000000000000000000094 /* AccessibilityCapturer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B4 /* AccessibilityCapturer.swift */; };
+		1A0000000000000000000095 /* ForcedCapturer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B5 /* ForcedCapturer.swift */; };
+		1A0000000000000000000096 /* CaptureResultPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B6 /* CaptureResultPanel.swift */; };
+		1A0000000000000000000097 /* HotkeyCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B7 /* HotkeyCoordinator.swift */; };
+		1A0000000000000000000098 /* HotkeyRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B8 /* HotkeyRecorder.swift */; };
+		1A0000000000000000000099 /* ClipboardVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000B9 /* ClipboardVault.swift */; };
+		1A00000000000000000000A0 /* HotkeyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C0 /* HotkeyTests.swift */; };
+		1A00000000000000000000A1 /* CapturePipelineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C1 /* CapturePipelineTests.swift */; };
+		1A00000000000000000000A2 /* ClipboardVaultTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C2 /* ClipboardVaultTests.swift */; };
+		1A00000000000000000000A3 /* TranslationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C3 /* TranslationSession.swift */; };
+		1A00000000000000000000A4 /* TranslationPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C4 /* TranslationPanel.swift */; };
+		1A00000000000000000000A5 /* PanelGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C5 /* PanelGeometry.swift */; };
+		1A00000000000000000000A6 /* TranslationSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C6 /* TranslationSessionTests.swift */; };
+		1A00000000000000000000A7 /* PanelGeometryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C7 /* PanelGeometryTests.swift */; };
+		1A00000000000000000000A8 /* SelectionGestureRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C8 /* SelectionGestureRecognizer.swift */; };
+		1A00000000000000000000A9 /* MouseGestureMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000C9 /* MouseGestureMonitor.swift */; };
+		1A00000000000000000000AA /* HintBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000CA /* HintBarController.swift */; };
+		1A00000000000000000000AB /* HintBarCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000CB /* HintBarCoordinator.swift */; };
+		1A00000000000000000000AC /* HintBarGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000CC /* HintBarGeometry.swift */; };
+		1A00000000000000000000F1 /* PermissionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000F2 /* PermissionCoordinator.swift */; };
+		1A00000000000000000000F3 /* OnboardingWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000F4 /* OnboardingWindowController.swift */; };
+		1A00000000000000000000F5 /* PermissionGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000F6 /* PermissionGuideView.swift */; };
+		1A0000000000000000000115 /* PanelKeyRoutingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000114 /* PanelKeyRoutingTests.swift */; };
+		1A0000000000000000000117 /* PanelKeyRouting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000116 /* PanelKeyRouting.swift */; };
+		1A00000000000000000000F7 /* PermissionCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000F8 /* PermissionCoordinatorTests.swift */; };
+		1A00000000000000000000F9 /* OnboardingWindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000FA /* OnboardingWindowTests.swift */; };
+		1A00000000000000000000FC /* HintAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000FD /* HintAction.swift */; };
+		1A00000000000000000000FE /* PanelMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000FF /* PanelMarkdown.swift */; };
+		1A0000000000000000000100 /* PanelMarkdownTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000101 /* PanelMarkdownTests.swift */; };
+		1A0000000000000000000102 /* FirstTokenLatency.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000103 /* FirstTokenLatency.swift */; };
+		1A0000000000000000000104 /* FirstTokenLatencyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000105 /* FirstTokenLatencyTests.swift */; };
+		1A0000000000000000000106 /* ConnectionPreWarmer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000107 /* ConnectionPreWarmer.swift */; };
+		1A0000000000000000000108 /* ConnectionPreWarmerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000109 /* ConnectionPreWarmerTests.swift */; };
+		1A0000000000000000000111 /* SharedNetworkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000110 /* SharedNetworkSession.swift */; };
+		1A0000000000000000000113 /* AccessibilityTreeGateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000112 /* AccessibilityTreeGateTests.swift */; };
+		1A0000000000000000000118 /* LoginItemCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000119 /* LoginItemCoordinator.swift */; };
+		1A000000000000000000011A /* LoginItemCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000011B /* LoginItemCoordinatorTests.swift */; };
+		1A000000000000000000011D /* CaptureCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000011C /* CaptureCoordinator.swift */; };
+		1A000000000000000000011F /* CaptureCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000011E /* CaptureCoordinatorTests.swift */; };
+		1A0000000000000000000121 /* HotkeyCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000120 /* HotkeyCoordinatorTests.swift */; };
+		1A0000000000000000000123 /* ScreenshotCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000122 /* ScreenshotCoordinator.swift */; };
+		1A0000000000000000000168 /* IntentArbiter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000167 /* IntentArbiter.swift */; };
+		1A000000000000000000016E /* CommandKeyTap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000016D /* CommandKeyTap.swift */; };
+		1A0000000000000000000170 /* TextReplacer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000016F /* TextReplacer.swift */; };
+		1A0000000000000000000125 /* RegionSelectWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000124 /* RegionSelectWindowController.swift */; };
+		1A0000000000000000000127 /* ScreenCaptureKitCapturer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000126 /* ScreenCaptureKitCapturer.swift */; };
+		1A0000000000000000000129 /* ScreenshotCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000128 /* ScreenshotCoordinatorTests.swift */; };
+		1A000000000000000000016A /* IntentArbiterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000169 /* IntentArbiterTests.swift */; };
+		1A000000000000000000016C /* IntentArbiterCrossPathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000016B /* IntentArbiterCrossPathTests.swift */; };
+		1A0000000000000000000172 /* TextReplacerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000171 /* TextReplacerTests.swift */; };
+		1A0000000000000000000178 /* GlossarySelectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000177 /* GlossarySelectionTests.swift */; };
+		1A000000000000000000017A /* MarkdownProseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000179 /* MarkdownProseTests.swift */; };
+		1A0000000000000000000141 /* RegionClampTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000140 /* RegionClampTests.swift */; };
+		1A000000000000000000012B /* TranslationPanelLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000012A /* TranslationPanelLifecycleTests.swift */; };
+		1A000000000000000000012D /* HintBarControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000012C /* HintBarControllerTests.swift */; };
+		1A000000000000000000012F /* TranslationPanelResizeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000012E /* TranslationPanelResizeTests.swift */; };
+		1A0000000000000000000131 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000130 /* AppIcon.icns */; };
+		F01000000000000000000001 /* FollowUpSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000001 /* FollowUpSeed.swift */; };
+		F01000000000000000000002 /* FollowUpSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000002 /* FollowUpSession.swift */; };
+		F01000000000000000000003 /* FollowUpWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000003 /* FollowUpWindow.swift */; };
+		F01000000000000000000004 /* FollowUpWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000004 /* FollowUpWindowView.swift */; };
+		F01000000000000000000009 /* FollowUpBudget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000009 /* FollowUpBudget.swift */; };
+		F01000000000000000000005 /* FollowUpSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000005 /* FollowUpSessionTests.swift */; };
+		F01000000000000000000006 /* FollowUpProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000006 /* FollowUpProtocolTests.swift */; };
+		F01000000000000000000007 /* FollowUpEntryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000007 /* FollowUpEntryTests.swift */; };
+		F01000000000000000000008 /* FollowUpWindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02000000000000000000008 /* FollowUpWindowTests.swift */; };
+		A6C4A1000000000000000002 /* AccessibilityCaptureRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6C4A1000000000000000001 /* AccessibilityCaptureRequest.swift */; };
+		D1C700000000000000000001 /* LocalDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C700000000000000000002 /* LocalDictionary.swift */; };
+		D1C700000000000000000011 /* CompressedCoreDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C700000000000000000012 /* CompressedCoreDictionary.swift */; };
+		D1C700000000000000000013 /* LocalDictionaryFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C700000000000000000014 /* LocalDictionaryFormatting.swift */; };
+		D1C700000000000000000007 /* LocalDictionaryCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C700000000000000000008 /* LocalDictionaryCoordinator.swift */; };
+		D1C700000000000000000003 /* ecdict-core.gdict in Resources */ = {isa = PBXBuildFile; fileRef = D1C700000000000000000004 /* ecdict-core.gdict */; };
+		D1C700000000000000000005 /* LocalDictionaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C700000000000000000006 /* LocalDictionaryTests.swift */; };
+		F255706653888CB9EC4AABAF /* RegionGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DD113BC87A13B5F7826DF5F /* RegionGeometry.swift */; };
+		EFA20A16F2B6E8090F2F92F6 /* RegionSelectionSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76257C52FBF53A79DA17AF9C /* RegionSelectionSession.swift */; };
+		993061B8EBE16EFDB2DCE069 /* RegionSelectOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F778065834C5044501294A38 /* RegionSelectOverlayView.swift */; };
+		3C7E46A12B72DA20D5DF2CE6 /* PanelFrameGestureHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F292BB9411BF90FB7FDED33 /* PanelFrameGestureHandler.swift */; };
+		EDDFA6D95CEACD2A1FE95E96 /* PanelOriginalSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E48C60B7E7DA7B0727A201B5 /* PanelOriginalSection.swift */; };
+		F8DDF17BC4092544E1631660 /* PanelResultHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 522153BB98FB0E7695CE911A /* PanelResultHeader.swift */; };
+		C468D42360A47E03D92E81B9 /* PanelDictionaryCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94B3B09FB0F57C3BFBB6894D /* PanelDictionaryCardView.swift */; };
+		716353C8F0DFE3933EEF7DFC /* PanelResultActionBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A6E6AE1A7F12C50646AF29 /* PanelResultActionBar.swift */; };
+		96CE800776E7D5741D92CDA1 /* FollowUpReadingScrollCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59DFB9B280B59A83F359ED95 /* FollowUpReadingScrollCoordinator.swift */; };
+		1B4C9172FC0245CAAA2C5CD1 /* FollowUpTurnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE64D749D3A02604B1BAB7FE /* FollowUpTurnView.swift */; };
+		01292464C51856B70305148A /* GeneralSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2ED215750898EBFBAF150DA /* GeneralSettingsView.swift */; };
+		87AF9424EE5601ACEE544EE3 /* ShortcutsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26B038E5A5279A6EE93B097B /* ShortcutsSettingsView.swift */; };
+		2E1CDD5A25A66F96C2D7510C /* TranslationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE735266279A145F2F9CDA76 /* TranslationSettingsView.swift */; };
+		2A08A32D1427FF5B79CA3091 /* CustomActionsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 068AAD692843EC994D95236E /* CustomActionsSettingsView.swift */; };
+		B1C97FB200817DA918FC55FA /* GlossarySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 534D3AE9CDFA9E708666F8E4 /* GlossarySettingsView.swift */; };
+		1A0000000000000000000F11 /* GlanceDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000F12 /* GlanceDiagnostics.swift */; };
+		1A0000000000000000000F13 /* SettingsRecordCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000F14 /* SettingsRecordCodec.swift */; };
+		890D5000FA522EF8791D473E /* RegionSelectWindowControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 869BE36BFB1185C370A8C2EA /* RegionSelectWindowControllerTests.swift */; };
+		6E444D8A739794363FCC84BE /* FollowUpInterruptionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC41ABA494BA0D7F32FD420 /* FollowUpInterruptionTests.swift */; };
+		5A42C9E2D4A3D88DF9198FCE /* ScreenshotCoordinatorIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8661F96B61C457F7304264A /* ScreenshotCoordinatorIntegrationTests.swift */; };
+		BFCA66B2CC27899E821119B4 /* TranslationPanelTransitionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F998C99EEEE36D2D38360F59 /* TranslationPanelTransitionTests.swift */; };
+		CD8DA7D9FE9D545FEA21E438 /* TextReplacerBlindAndGuardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44D7754B8AA149C657EE7B8E /* TextReplacerBlindAndGuardTests.swift */; };
+		8E8FA38B86CB3BC73AB72D7E /* SettingsNavigationRailTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31F3589D60D581A1EA75F2B3 /* SettingsNavigationRailTests.swift */; };
+		B0B100000000000000000001 /* OpticalTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B100000000000000000002 /* OpticalTextEditor.swift */; };
+		B0B100000000000000000003 /* InputCapsulePresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B100000000000000000004 /* InputCapsulePresentation.swift */; };
+		B0B100000000000000000005 /* InputCapsuleResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B100000000000000000006 /* InputCapsuleResultView.swift */; };
+		B0B100000000000000000007 /* FollowUpSourcePresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B100000000000000000008 /* FollowUpSourcePresentation.swift */; };
+		B0B100000000000000000009 /* FollowUpSourceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B10000000000000000000A /* FollowUpSourceViews.swift */; };
+		B0B10000000000000000000B /* OpticalScaffoldTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B10000000000000000000C /* OpticalScaffoldTests.swift */; };
+		B0B10000000000000000000D /* InputCapsulePolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B10000000000000000000E /* InputCapsulePolicyTests.swift */; };
+		B0B10000000000000000000F /* FollowUpPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B100000000000000000010 /* FollowUpPolicyTests.swift */; };
+		7511E02C108C46199FC8F516 /* AXMessagingBudgetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3149044A2F404D1BBD70A713 /* AXMessagingBudgetTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A0000000000000000000019 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A0000000000000000000004;
+			remoteInfo = Glance;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A11400000000000000000002 /* ScreenshotTextRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTextRecognizer.swift; sourceTree = "<group>"; };
+		A11400000000000000000004 /* TranslationPanelChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanelChrome.swift; sourceTree = "<group>"; };
+		A11400000000000000000006 /* AppAppearanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAppearanceTests.swift; sourceTree = "<group>"; };
+		A11400000000000000000008 /* SettingsStoreProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStoreProviderTests.swift; sourceTree = "<group>"; };
+		A1140000000000000000000A /* SettingsWindowViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowViewTests.swift; sourceTree = "<group>"; };
+		A1140000000000000000000C /* SettingsDropdownTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsDropdownTests.swift; sourceTree = "<group>"; };
+		A1140000000000000000000E /* PanelDictionaryPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelDictionaryPresentationTests.swift; sourceTree = "<group>"; };
+		A11400000000000000000010 /* ScreenshotTextRecognizerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTextRecognizerTests.swift; sourceTree = "<group>"; };
+		A11400000000000000000012 /* TranslationSessionDictionaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationSessionDictionaryTests.swift; sourceTree = "<group>"; };
+		A11400000000000000000014 /* TranslationPanelScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanelScreenshotTests.swift; sourceTree = "<group>"; };
+		C07500000000000000000002 /* AXCaptureExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXCaptureExecutor.swift; sourceTree = "<group>"; };
+		D720B18F8C004132A679D801 /* AccessibilitySelectionReaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilitySelectionReaderTests.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000042 /* StreamExecution.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamExecution.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000040 /* StreamExecutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamExecutionTests.swift; sourceTree = "<group>"; };
+		D10000000000000000000001 /* TranslationEngineModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationEngineModels.swift; sourceTree = "<group>"; };
+		D10000000000000000000003 /* SessionTranslationCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionTranslationCache.swift; sourceTree = "<group>"; };
+		D10000000000000000000005 /* TranslationTiming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationTiming.swift; sourceTree = "<group>"; };
+		D10000000000000000000007 /* SessionTranslationCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionTranslationCacheTests.swift; sourceTree = "<group>"; };
+		D20000000000000000000001 /* SystemTranslationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemTranslationEngine.swift; sourceTree = "<group>"; };
+		D20000000000000000000003 /* TranslationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationEngine.swift; sourceTree = "<group>"; };
+		D20000000000000000000007 /* SystemTranslationDownloadHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemTranslationDownloadHost.swift; sourceTree = "<group>"; };
+		D20000000000000000000005 /* TranslationEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationEngineTests.swift; sourceTree = "<group>"; };
+		D40000000000000000000001 /* SettingsSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSession.swift; sourceTree = "<group>"; };
+		D40000000000000000000003 /* SettingsSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSessionTests.swift; sourceTree = "<group>"; };
+		D30000000000000000000001 /* LRUCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LRUCache.swift; sourceTree = "<group>"; };
+		D30000000000000000000003 /* ThinkingPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkingPolicy.swift; sourceTree = "<group>"; };
+		D30000000000000000000005 /* SpeculativePrefetchStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeculativePrefetchStore.swift; sourceTree = "<group>"; };
+		C0DE0000000000000000001A /* PanelExecutionModuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelExecutionModuleTests.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000018 /* PanelExecutionModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelExecutionModule.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000016 /* PanelReplacementModuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelReplacementModuleTests.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000014 /* PanelReplacementModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelReplacementModule.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000012 /* ClipboardLoanAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardLoanAccess.swift; sourceTree = "<group>"; };
+		C0DE0000000000000000000A /* ProviderEditorStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderEditorStateTests.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000008 /* ProviderSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderSettingsView.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000050 /* SettingsNavigationRail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsNavigationRail.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000007 /* ProviderEditorState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderEditorState.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000004 /* PanelScrollFollowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelScrollFollowTests.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000002 /* PanelScrollFollow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelScrollFollow.swift; sourceTree = "<group>"; };
+		1A0000000000000000000006 /* Glance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Glance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000007 /* GlanceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GlanceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000030 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		1A0000000000000000000031 /* GlanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlanceApp.swift; sourceTree = "<group>"; };
+		1A0000000000000000000032 /* MenuContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuContent.swift; sourceTree = "<group>"; };
+		1A0000000000000000000033 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000134 /* PanelSizingModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelSizingModule.swift; sourceTree = "<group>"; };
+		C0DE00000000000000000030 /* AppAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAppearance.swift; sourceTree = "<group>"; };
+		1A0000000000000000000150 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		1A0000000000000000000187 /* PanelControlStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelControlStyle.swift; sourceTree = "<group>"; };
+		1A0000000000000000000189 /* StreamingWaitLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingWaitLabel.swift; sourceTree = "<group>"; };
+		1A0000000000000000000191 /* OpticalSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalSurface.swift; sourceTree = "<group>"; };
+		6800000000000000000000A1 /* SettingsControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsControls.swift; sourceTree = "<group>"; };
+		6800000000000000000000A2 /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		6800000000000000000000A3 /* PanelSpeechController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelSpeechController.swift; sourceTree = "<group>"; };
+		6800000000000000000000A4 /* TranslationPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanelView.swift; sourceTree = "<group>"; };
+		6800000000000000000000A5 /* FavoriteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteStore.swift; sourceTree = "<group>"; };
+		6800000000000000000000A6 /* FavoritesWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesWindow.swift; sourceTree = "<group>"; };
+		6800000000000000000000D2 /* FavoritesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesTests.swift; sourceTree = "<group>"; };
+		6800000000000000000000A7 /* InputTranslationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputTranslationController.swift; sourceTree = "<group>"; };
+		6800000000000000000000A8 /* InputTranslationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputTranslationView.swift; sourceTree = "<group>"; };
+		6800000000000000000000D3 /* InputTranslationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputTranslationTests.swift; sourceTree = "<group>"; };
+		6800000000000000000000D1 /* PanelSpeechControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelSpeechControllerTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000135 /* PanelSizingModuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelSizingModuleTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000153 /* PanelPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelPresentation.swift; sourceTree = "<group>"; };
+		1A0000000000000000000155 /* PanelPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelPresentationTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000158 /* ReadEligibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadEligibility.swift; sourceTree = "<group>"; };
+		1A000000000000000000015A /* ReadEligibilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadEligibilityTests.swift; sourceTree = "<group>"; };
+		1A000000000000000000015C /* PanelAssembly.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelAssembly.swift; sourceTree = "<group>"; };
+		1A000000000000000000015E /* PanelEntryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelEntryTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000164 /* TargetResolution.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetResolution.swift; sourceTree = "<group>"; };
+		1A0000000000000000000166 /* TargetResolutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetResolutionTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000138 /* CaptureResultPanelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureResultPanelTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000034 /* AppStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStateTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000035 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000000000000000000F01 /* Glance.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Glance.entitlements; sourceTree = "<group>"; };
+		1A0000000000000000000F02 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		1A0000000000000000000F03 /* LocalSigning.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = LocalSigning.xcconfig.example; sourceTree = "<group>"; };
+		1A0000000000000000000050 /* LLMSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMSettings.swift; sourceTree = "<group>"; };
+		1A0000000000000000000051 /* LLMError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMError.swift; sourceTree = "<group>"; };
+		1A0000000000000000000052 /* SSEParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSEParser.swift; sourceTree = "<group>"; };
+		1A0000000000000000000053 /* SSETransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSETransport.swift; sourceTree = "<group>"; };
+		1A0000000000000000000054 /* OpenAIStreamClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIStreamClient.swift; sourceTree = "<group>"; };
+		1A0000000000000000000055 /* AnthropicStreamClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnthropicStreamClient.swift; sourceTree = "<group>"; };
+		1A0000000000000000000056 /* TranslationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationService.swift; sourceTree = "<group>"; };
+		1A0000000000000000000173 /* GlossarySelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlossarySelection.swift; sourceTree = "<group>"; };
+		1A0000000000000000000175 /* MarkdownProse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownProse.swift; sourceTree = "<group>"; };
+		1A000000000000000000017B /* APIProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIProtocol.swift; sourceTree = "<group>"; };
+		1A000000000000000000017D /* ProviderProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderProfile.swift; sourceTree = "<group>"; };
+		1A000000000000000000017F /* Languages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Languages.swift; sourceTree = "<group>"; };
+		1A0000000000000000000181 /* LocalLanguageDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalLanguageDetector.swift; sourceTree = "<group>"; };
+		1A0000000000000000000183 /* ReadingTextSize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingTextSize.swift; sourceTree = "<group>"; };
+		1A0000000000000000000185 /* Glossary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glossary.swift; sourceTree = "<group>"; };
+		1A0000000000000000000057 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		1A0000000000000000000058 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		1A0000000000000000000080 /* URLProtocolStub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLProtocolStub.swift; sourceTree = "<group>"; };
+		1A0000000000000000000081 /* SSEParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSEParserTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000082 /* OpenAIStreamClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIStreamClientTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000083 /* AnthropicStreamClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnthropicStreamClientTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000084 /* LLMSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMSettingsTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000085 /* TranslationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationServiceTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000086 /* KeychainStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStoreTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000087 /* SettingsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStoreTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B0 /* Hotkey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotkey.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B1 /* HotkeyCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyCenter.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B2 /* CaptureModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureModels.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B4 /* AccessibilityCapturer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityCapturer.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B5 /* ForcedCapturer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForcedCapturer.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B6 /* CaptureResultPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureResultPanel.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B7 /* HotkeyCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyCoordinator.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B8 /* HotkeyRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyRecorder.swift; sourceTree = "<group>"; };
+		1A00000000000000000000B9 /* ClipboardVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardVault.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C0 /* HotkeyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C1 /* CapturePipelineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturePipelineTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C2 /* ClipboardVaultTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardVaultTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C3 /* TranslationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationSession.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C4 /* TranslationPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanel.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C5 /* PanelGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelGeometry.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C6 /* TranslationSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationSessionTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C7 /* PanelGeometryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelGeometryTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C8 /* SelectionGestureRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionGestureRecognizer.swift; sourceTree = "<group>"; };
+		1A00000000000000000000C9 /* MouseGestureMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseGestureMonitor.swift; sourceTree = "<group>"; };
+		1A00000000000000000000CA /* HintBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintBarController.swift; sourceTree = "<group>"; };
+		1A00000000000000000000CB /* HintBarCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintBarCoordinator.swift; sourceTree = "<group>"; };
+		1A00000000000000000000CC /* HintBarGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintBarGeometry.swift; sourceTree = "<group>"; };
+		1A00000000000000000000CE /* SelectionGestureRecognizerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionGestureRecognizerTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000CF /* HintBarGeometryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintBarGeometryTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000D0 /* HintBarCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintBarCoordinatorTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000D1 /* XCTestCase+WaitUntil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+WaitUntil.swift"; sourceTree = "<group>"; };
+		1A00000000000000000000D2 /* XCTestCase+SoleInstanceGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+SoleInstanceGuard.swift"; sourceTree = "<group>"; };
+		1A00000000000000000000D4 /* CaptureTimingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureTimingTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000FD /* HintAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintAction.swift; sourceTree = "<group>"; };
+		1A00000000000000000000FF /* PanelMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelMarkdown.swift; sourceTree = "<group>"; };
+		1A0000000000000000000101 /* PanelMarkdownTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelMarkdownTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000103 /* FirstTokenLatency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstTokenLatency.swift; sourceTree = "<group>"; };
+		1A0000000000000000000105 /* FirstTokenLatencyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstTokenLatencyTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000107 /* ConnectionPreWarmer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionPreWarmer.swift; sourceTree = "<group>"; };
+		1A0000000000000000000109 /* ConnectionPreWarmerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionPreWarmerTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000110 /* SharedNetworkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedNetworkSession.swift; sourceTree = "<group>"; };
+		1A0000000000000000000112 /* AccessibilityTreeGateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityTreeGateTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000114 /* PanelKeyRoutingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelKeyRoutingTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000116 /* PanelKeyRouting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelKeyRouting.swift; sourceTree = "<group>"; };
+		1A00000000000000000000F2 /* PermissionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionCoordinator.swift; sourceTree = "<group>"; };
+		1A00000000000000000000F4 /* OnboardingWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingWindowController.swift; sourceTree = "<group>"; };
+		1A00000000000000000000F6 /* PermissionGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionGuideView.swift; sourceTree = "<group>"; };
+		1A00000000000000000000F8 /* PermissionCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionCoordinatorTests.swift; sourceTree = "<group>"; };
+		1A00000000000000000000FA /* OnboardingWindowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingWindowTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000119 /* LoginItemCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemCoordinator.swift; sourceTree = "<group>"; };
+		1A000000000000000000011B /* LoginItemCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemCoordinatorTests.swift; sourceTree = "<group>"; };
+		1A000000000000000000011C /* CaptureCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureCoordinator.swift; sourceTree = "<group>"; };
+		1A000000000000000000011E /* CaptureCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureCoordinatorTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000120 /* HotkeyCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyCoordinatorTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000122 /* ScreenshotCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotCoordinator.swift; sourceTree = "<group>"; };
+		1A0000000000000000000167 /* IntentArbiter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentArbiter.swift; sourceTree = "<group>"; };
+		1A000000000000000000016D /* CommandKeyTap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandKeyTap.swift; sourceTree = "<group>"; };
+		1A000000000000000000016F /* TextReplacer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextReplacer.swift; sourceTree = "<group>"; };
+		1A0000000000000000000124 /* RegionSelectWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionSelectWindowController.swift; sourceTree = "<group>"; };
+		1A0000000000000000000126 /* ScreenCaptureKitCapturer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureKitCapturer.swift; sourceTree = "<group>"; };
+		1A0000000000000000000128 /* ScreenshotCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotCoordinatorTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000169 /* IntentArbiterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentArbiterTests.swift; sourceTree = "<group>"; };
+		1A000000000000000000016B /* IntentArbiterCrossPathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentArbiterCrossPathTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000171 /* TextReplacerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextReplacerTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000177 /* GlossarySelectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlossarySelectionTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000179 /* MarkdownProseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownProseTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000140 /* RegionClampTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionClampTests.swift; sourceTree = "<group>"; };
+		1A000000000000000000012A /* TranslationPanelLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanelLifecycleTests.swift; sourceTree = "<group>"; };
+		1A000000000000000000012C /* HintBarControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintBarControllerTests.swift; sourceTree = "<group>"; };
+		1A000000000000000000012E /* TranslationPanelResizeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanelResizeTests.swift; sourceTree = "<group>"; };
+		1A0000000000000000000130 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		1A0000000000000000000133 /* AppIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AppIcon.png; sourceTree = "<group>"; };
+		F02000000000000000000001 /* FollowUpSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpSeed.swift; sourceTree = "<group>"; };
+		F02000000000000000000002 /* FollowUpSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpSession.swift; sourceTree = "<group>"; };
+		F02000000000000000000003 /* FollowUpWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpWindow.swift; sourceTree = "<group>"; };
+		F02000000000000000000004 /* FollowUpWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpWindowView.swift; sourceTree = "<group>"; };
+		F02000000000000000000009 /* FollowUpBudget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpBudget.swift; sourceTree = "<group>"; };
+		F02000000000000000000005 /* FollowUpSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpSessionTests.swift; sourceTree = "<group>"; };
+		F02000000000000000000006 /* FollowUpProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpProtocolTests.swift; sourceTree = "<group>"; };
+		F02000000000000000000007 /* FollowUpEntryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpEntryTests.swift; sourceTree = "<group>"; };
+		F02000000000000000000008 /* FollowUpWindowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpWindowTests.swift; sourceTree = "<group>"; };
+		A6C4A1000000000000000001 /* AccessibilityCaptureRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityCaptureRequest.swift; sourceTree = "<group>"; };
+		D1C700000000000000000002 /* LocalDictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDictionary.swift; sourceTree = "<group>"; };
+		D1C700000000000000000012 /* CompressedCoreDictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompressedCoreDictionary.swift; sourceTree = "<group>"; };
+		D1C700000000000000000014 /* LocalDictionaryFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDictionaryFormatting.swift; sourceTree = "<group>"; };
+		D1C700000000000000000008 /* LocalDictionaryCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDictionaryCoordinator.swift; sourceTree = "<group>"; };
+		D1C700000000000000000004 /* ecdict-core.gdict */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ecdict-core.gdict"; sourceTree = "<group>"; };
+		D1C700000000000000000006 /* LocalDictionaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDictionaryTests.swift; sourceTree = "<group>"; };
+		1DD113BC87A13B5F7826DF5F /* RegionGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionGeometry.swift; sourceTree = "<group>"; };
+		76257C52FBF53A79DA17AF9C /* RegionSelectionSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionSelectionSession.swift; sourceTree = "<group>"; };
+		F778065834C5044501294A38 /* RegionSelectOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionSelectOverlayView.swift; sourceTree = "<group>"; };
+		7F292BB9411BF90FB7FDED33 /* PanelFrameGestureHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelFrameGestureHandler.swift; sourceTree = "<group>"; };
+		E48C60B7E7DA7B0727A201B5 /* PanelOriginalSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelOriginalSection.swift; sourceTree = "<group>"; };
+		522153BB98FB0E7695CE911A /* PanelResultHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelResultHeader.swift; sourceTree = "<group>"; };
+		94B3B09FB0F57C3BFBB6894D /* PanelDictionaryCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelDictionaryCardView.swift; sourceTree = "<group>"; };
+		B0A6E6AE1A7F12C50646AF29 /* PanelResultActionBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelResultActionBar.swift; sourceTree = "<group>"; };
+		59DFB9B280B59A83F359ED95 /* FollowUpReadingScrollCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpReadingScrollCoordinator.swift; sourceTree = "<group>"; };
+		AE64D749D3A02604B1BAB7FE /* FollowUpTurnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpTurnView.swift; sourceTree = "<group>"; };
+		B2ED215750898EBFBAF150DA /* GeneralSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralSettingsView.swift; sourceTree = "<group>"; };
+		26B038E5A5279A6EE93B097B /* ShortcutsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutsSettingsView.swift; sourceTree = "<group>"; };
+		FE735266279A145F2F9CDA76 /* TranslationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationSettingsView.swift; sourceTree = "<group>"; };
+		068AAD692843EC994D95236E /* CustomActionsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomActionsSettingsView.swift; sourceTree = "<group>"; };
+		534D3AE9CDFA9E708666F8E4 /* GlossarySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlossarySettingsView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000F12 /* GlanceDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlanceDiagnostics.swift; sourceTree = "<group>"; };
+		1A0000000000000000000F14 /* SettingsRecordCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRecordCodec.swift; sourceTree = "<group>"; };
+		869BE36BFB1185C370A8C2EA /* RegionSelectWindowControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionSelectWindowControllerTests.swift; sourceTree = "<group>"; };
+		6EC41ABA494BA0D7F32FD420 /* FollowUpInterruptionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpInterruptionTests.swift; sourceTree = "<group>"; };
+		B8661F96B61C457F7304264A /* ScreenshotCoordinatorIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotCoordinatorIntegrationTests.swift; sourceTree = "<group>"; };
+		F998C99EEEE36D2D38360F59 /* TranslationPanelTransitionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationPanelTransitionTests.swift; sourceTree = "<group>"; };
+		44D7754B8AA149C657EE7B8E /* TextReplacerBlindAndGuardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextReplacerBlindAndGuardTests.swift; sourceTree = "<group>"; };
+		31F3589D60D581A1EA75F2B3 /* SettingsNavigationRailTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsNavigationRailTests.swift; sourceTree = "<group>"; };
+		B0B100000000000000000002 /* OpticalTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalTextEditor.swift; sourceTree = "<group>"; };
+		B0B100000000000000000004 /* InputCapsulePresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputCapsulePresentation.swift; sourceTree = "<group>"; };
+		B0B100000000000000000006 /* InputCapsuleResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputCapsuleResultView.swift; sourceTree = "<group>"; };
+		B0B100000000000000000008 /* FollowUpSourcePresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpSourcePresentation.swift; sourceTree = "<group>"; };
+		B0B10000000000000000000A /* FollowUpSourceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpSourceViews.swift; sourceTree = "<group>"; };
+		B0B10000000000000000000C /* OpticalScaffoldTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalScaffoldTests.swift; sourceTree = "<group>"; };
+		B0B10000000000000000000E /* InputCapsulePolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputCapsulePolicyTests.swift; sourceTree = "<group>"; };
+		B0B100000000000000000010 /* FollowUpPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpPolicyTests.swift; sourceTree = "<group>"; };
+		3149044A2F404D1BBD70A713 /* AXMessagingBudgetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXMessagingBudgetTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A000000000000000000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000017 /* Glance */,
+				1A0000000000000000000018 /* GlanceTests */,
+				1A0000000000000000000036 /* Config */,
+				1A0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000006 /* Glance.app */,
+				1A0000000000000000000007 /* GlanceTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000017 /* Glance */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000031 /* GlanceApp.swift */,
+				1A0000000000000000000030 /* AppState.swift */,
+				1A0000000000000000000032 /* MenuContent.swift */,
+				C0DE00000000000000000099 /* Settings */,
+				1A00000000000000000000FB /* Permissions */,
+				1A0000000000000000000060 /* LLM */,
+				1A0000000000000000000061 /* Capture */,
+				F0300000000000000000005A /* FollowUp */,
+				1A0000000000000000000062 /* Panel */,
+				1A0000000000000000000152 /* Design */,
+				1A0000000000000000000063 /* HintBar */,
+				6800000000000000000000C1 /* Favorites */,
+				D1C700000000000000000010 /* Dictionary */,
+				6800000000000000000000C2 /* InputTranslation */,
+				1A0000000000000000000132 /* Resources */,
+			);
+			path = Glance;
+			sourceTree = "<group>";
+		};
+		C0DE00000000000000000099 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000058 /* SettingsStore.swift */,
+				1A0000000000000000000033 /* SettingsView.swift */,
+				D40000000000000000000001 /* SettingsSession.swift */,
+				C0DE00000000000000000050 /* SettingsNavigationRail.swift */,
+				C0DE00000000000000000007 /* ProviderEditorState.swift */,
+				C0DE00000000000000000008 /* ProviderSettingsView.swift */,
+				1A0000000000000000000119 /* LoginItemCoordinator.swift */,
+				1A00000000000000000000B7 /* HotkeyCoordinator.swift */,
+				1A00000000000000000000B8 /* HotkeyRecorder.swift */,
+				B2ED215750898EBFBAF150DA /* GeneralSettingsView.swift */,
+				26B038E5A5279A6EE93B097B /* ShortcutsSettingsView.swift */,
+				FE735266279A145F2F9CDA76 /* TranslationSettingsView.swift */,
+				068AAD692843EC994D95236E /* CustomActionsSettingsView.swift */,
+				534D3AE9CDFA9E708666F8E4 /* GlossarySettingsView.swift */,
+				1A0000000000000000000F12 /* GlanceDiagnostics.swift */,
+				1A0000000000000000000F14 /* SettingsRecordCodec.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000018 /* GlanceTests */ = {
+			isa = PBXGroup;
+			children = (
+				3149044A2F404D1BBD70A713 /* AXMessagingBudgetTests.swift */,
+				C0DE00000000000000000040 /* StreamExecutionTests.swift */,
+				1A0000000000000000000034 /* AppStateTests.swift */,
+				1A0000000000000000000080 /* URLProtocolStub.swift */,
+				1A0000000000000000000081 /* SSEParserTests.swift */,
+				1A0000000000000000000082 /* OpenAIStreamClientTests.swift */,
+				1A0000000000000000000083 /* AnthropicStreamClientTests.swift */,
+				1A0000000000000000000084 /* LLMSettingsTests.swift */,
+				1A0000000000000000000085 /* TranslationServiceTests.swift */,
+				1A0000000000000000000086 /* KeychainStoreTests.swift */,
+				1A0000000000000000000087 /* SettingsStoreTests.swift */,
+				A11400000000000000000006 /* AppAppearanceTests.swift */,
+				A11400000000000000000008 /* SettingsStoreProviderTests.swift */,
+				C0DE0000000000000000000A /* ProviderEditorStateTests.swift */,
+				A1140000000000000000000A /* SettingsWindowViewTests.swift */,
+				A1140000000000000000000C /* SettingsDropdownTests.swift */,
+				1A00000000000000000000C0 /* HotkeyTests.swift */,
+				1A00000000000000000000C1 /* CapturePipelineTests.swift */,
+				1A000000000000000000011E /* CaptureCoordinatorTests.swift */,
+				1A0000000000000000000120 /* HotkeyCoordinatorTests.swift */,
+				1A0000000000000000000128 /* ScreenshotCoordinatorTests.swift */,
+				1A0000000000000000000169 /* IntentArbiterTests.swift */,
+				1A000000000000000000016B /* IntentArbiterCrossPathTests.swift */,
+				1A0000000000000000000171 /* TextReplacerTests.swift */,
+				1A0000000000000000000177 /* GlossarySelectionTests.swift */,
+				1A0000000000000000000179 /* MarkdownProseTests.swift */,
+				1A0000000000000000000140 /* RegionClampTests.swift */,
+				1A000000000000000000012A /* TranslationPanelLifecycleTests.swift */,
+				A11400000000000000000014 /* TranslationPanelScreenshotTests.swift */,
+				1A000000000000000000012E /* TranslationPanelResizeTests.swift */,
+				1A0000000000000000000135 /* PanelSizingModuleTests.swift */,
+				6800000000000000000000D1 /* PanelSpeechControllerTests.swift */,
+				6800000000000000000000D2 /* FavoritesTests.swift */,
+				6800000000000000000000D3 /* InputTranslationTests.swift */,
+				1A0000000000000000000155 /* PanelPresentationTests.swift */,
+				A1140000000000000000000E /* PanelDictionaryPresentationTests.swift */,
+				C0DE00000000000000000016 /* PanelReplacementModuleTests.swift */,
+				C0DE0000000000000000001A /* PanelExecutionModuleTests.swift */,
+				1A000000000000000000015A /* ReadEligibilityTests.swift */,
+				1A000000000000000000015E /* PanelEntryTests.swift */,
+				1A0000000000000000000166 /* TargetResolutionTests.swift */,
+				1A0000000000000000000138 /* CaptureResultPanelTests.swift */,
+				1A00000000000000000000C2 /* ClipboardVaultTests.swift */,
+				1A00000000000000000000C6 /* TranslationSessionTests.swift */,
+				A11400000000000000000010 /* ScreenshotTextRecognizerTests.swift */,
+				A11400000000000000000012 /* TranslationSessionDictionaryTests.swift */,
+				1A00000000000000000000C7 /* PanelGeometryTests.swift */,
+				C0DE00000000000000000004 /* PanelScrollFollowTests.swift */,
+				1A00000000000000000000CE /* SelectionGestureRecognizerTests.swift */,
+				1A00000000000000000000CF /* HintBarGeometryTests.swift */,
+				1A00000000000000000000D0 /* HintBarCoordinatorTests.swift */,
+				1A000000000000000000012C /* HintBarControllerTests.swift */,
+				1A00000000000000000000D1 /* XCTestCase+WaitUntil.swift */,
+				1A00000000000000000000D2 /* XCTestCase+SoleInstanceGuard.swift */,
+				1A00000000000000000000D4 /* CaptureTimingTests.swift */,
+				1A0000000000000000000101 /* PanelMarkdownTests.swift */,
+				1A00000000000000000000F8 /* PermissionCoordinatorTests.swift */,
+				1A00000000000000000000FA /* OnboardingWindowTests.swift */,
+				1A0000000000000000000105 /* FirstTokenLatencyTests.swift */,
+				1A0000000000000000000109 /* ConnectionPreWarmerTests.swift */,
+				1A0000000000000000000112 /* AccessibilityTreeGateTests.swift */,
+				D720B18F8C004132A679D801 /* AccessibilitySelectionReaderTests.swift */,
+				1A0000000000000000000114 /* PanelKeyRoutingTests.swift */,
+				1A000000000000000000011B /* LoginItemCoordinatorTests.swift */,
+				F02000000000000000000005 /* FollowUpSessionTests.swift */,
+				F02000000000000000000006 /* FollowUpProtocolTests.swift */,
+				F02000000000000000000007 /* FollowUpEntryTests.swift */,
+				F02000000000000000000008 /* FollowUpWindowTests.swift */,
+				D1C700000000000000000006 /* LocalDictionaryTests.swift */,
+				869BE36BFB1185C370A8C2EA /* RegionSelectWindowControllerTests.swift */,
+				6EC41ABA494BA0D7F32FD420 /* FollowUpInterruptionTests.swift */,
+				B8661F96B61C457F7304264A /* ScreenshotCoordinatorIntegrationTests.swift */,
+				F998C99EEEE36D2D38360F59 /* TranslationPanelTransitionTests.swift */,
+				44D7754B8AA149C657EE7B8E /* TextReplacerBlindAndGuardTests.swift */,
+				31F3589D60D581A1EA75F2B3 /* SettingsNavigationRailTests.swift */,
+				B0B10000000000000000000C /* OpticalScaffoldTests.swift */,
+				B0B10000000000000000000E /* InputCapsulePolicyTests.swift */,
+				B0B100000000000000000010 /* FollowUpPolicyTests.swift */,
+				D10000000000000000000007 /* SessionTranslationCacheTests.swift */,
+				D20000000000000000000005 /* TranslationEngineTests.swift */,
+				D40000000000000000000003 /* SettingsSessionTests.swift */,
+			);
+			path = GlanceTests;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000036 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000035 /* Info.plist */,
+				1A0000000000000000000F01 /* Glance.entitlements */,
+				1A0000000000000000000F02 /* Signing.xcconfig */,
+				1A0000000000000000000F03 /* LocalSigning.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000060 /* LLM */ = {
+			isa = PBXGroup;
+			children = (
+				C0DE00000000000000000042 /* StreamExecution.swift */,
+				1A0000000000000000000050 /* LLMSettings.swift */,
+				1A0000000000000000000051 /* LLMError.swift */,
+				1A0000000000000000000052 /* SSEParser.swift */,
+				1A0000000000000000000053 /* SSETransport.swift */,
+				1A0000000000000000000054 /* OpenAIStreamClient.swift */,
+				1A0000000000000000000055 /* AnthropicStreamClient.swift */,
+				1A0000000000000000000056 /* TranslationService.swift */,
+				1A0000000000000000000173 /* GlossarySelection.swift */,
+				1A0000000000000000000175 /* MarkdownProse.swift */,
+				1A000000000000000000017B /* APIProtocol.swift */,
+				1A000000000000000000017D /* ProviderProfile.swift */,
+				1A000000000000000000017F /* Languages.swift */,
+				1A0000000000000000000181 /* LocalLanguageDetector.swift */,
+				1A0000000000000000000183 /* ReadingTextSize.swift */,
+				1A0000000000000000000185 /* Glossary.swift */,
+				1A0000000000000000000057 /* KeychainStore.swift */,
+				1A0000000000000000000103 /* FirstTokenLatency.swift */,
+				1A0000000000000000000107 /* ConnectionPreWarmer.swift */,
+				1A0000000000000000000110 /* SharedNetworkSession.swift */,
+				D10000000000000000000001 /* TranslationEngineModels.swift */,
+				D10000000000000000000003 /* SessionTranslationCache.swift */,
+				D10000000000000000000005 /* TranslationTiming.swift */,
+				D20000000000000000000001 /* SystemTranslationEngine.swift */,
+				D20000000000000000000007 /* SystemTranslationDownloadHost.swift */,
+				D20000000000000000000003 /* TranslationEngine.swift */,
+				D30000000000000000000001 /* LRUCache.swift */,
+				D30000000000000000000003 /* ThinkingPolicy.swift */,
+				D30000000000000000000005 /* SpeculativePrefetchStore.swift */,
+			);
+			path = LLM;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000061 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				1A00000000000000000000B0 /* Hotkey.swift */,
+				1A00000000000000000000B1 /* HotkeyCenter.swift */,
+				1A0000000000000000000158 /* ReadEligibility.swift */,
+				1A00000000000000000000B2 /* CaptureModels.swift */,
+				A6C4A1000000000000000001 /* AccessibilityCaptureRequest.swift */,
+				1A000000000000000000011C /* CaptureCoordinator.swift */,
+				1A0000000000000000000122 /* ScreenshotCoordinator.swift */,
+				1A0000000000000000000167 /* IntentArbiter.swift */,
+				1A000000000000000000016D /* CommandKeyTap.swift */,
+				1A0000000000000000000124 /* RegionSelectWindowController.swift */,
+				1A0000000000000000000126 /* ScreenCaptureKitCapturer.swift */,
+				A11400000000000000000002 /* ScreenshotTextRecognizer.swift */,
+				1A00000000000000000000B4 /* AccessibilityCapturer.swift */,
+				C07500000000000000000002 /* AXCaptureExecutor.swift */,
+				1A00000000000000000000B5 /* ForcedCapturer.swift */,
+				1A00000000000000000000B9 /* ClipboardVault.swift */,
+				C0DE00000000000000000012 /* ClipboardLoanAccess.swift */,
+				1A00000000000000000000B6 /* CaptureResultPanel.swift */,
+				1DD113BC87A13B5F7826DF5F /* RegionGeometry.swift */,
+				76257C52FBF53A79DA17AF9C /* RegionSelectionSession.swift */,
+				F778065834C5044501294A38 /* RegionSelectOverlayView.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		F0300000000000000000005A /* FollowUp */ = {
+			isa = PBXGroup;
+			children = (
+				F02000000000000000000001 /* FollowUpSeed.swift */,
+				F02000000000000000000002 /* FollowUpSession.swift */,
+				F02000000000000000000003 /* FollowUpWindow.swift */,
+				F02000000000000000000004 /* FollowUpWindowView.swift */,
+				F02000000000000000000009 /* FollowUpBudget.swift */,
+				59DFB9B280B59A83F359ED95 /* FollowUpReadingScrollCoordinator.swift */,
+				AE64D749D3A02604B1BAB7FE /* FollowUpTurnView.swift */,
+				B0B100000000000000000008 /* FollowUpSourcePresentation.swift */,
+				B0B10000000000000000000A /* FollowUpSourceViews.swift */,
+			);
+			path = FollowUp;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000062 /* Panel */ = {
+			isa = PBXGroup;
+			children = (
+				1A00000000000000000000C3 /* TranslationSession.swift */,
+				1A00000000000000000000C4 /* TranslationPanel.swift */,
+				C0DE00000000000000000002 /* PanelScrollFollow.swift */,
+				1A00000000000000000000C5 /* PanelGeometry.swift */,
+				1A0000000000000000000134 /* PanelSizingModule.swift */,
+				6800000000000000000000A3 /* PanelSpeechController.swift */,
+				6800000000000000000000A4 /* TranslationPanelView.swift */,
+				A11400000000000000000004 /* TranslationPanelChrome.swift */,
+				1A0000000000000000000153 /* PanelPresentation.swift */,
+				1A000000000000000000015C /* PanelAssembly.swift */,
+				C0DE00000000000000000014 /* PanelReplacementModule.swift */,
+				C0DE00000000000000000018 /* PanelExecutionModule.swift */,
+				1A0000000000000000000164 /* TargetResolution.swift */,
+				1A00000000000000000000FF /* PanelMarkdown.swift */,
+				1A0000000000000000000116 /* PanelKeyRouting.swift */,
+				1A000000000000000000016F /* TextReplacer.swift */,
+				7F292BB9411BF90FB7FDED33 /* PanelFrameGestureHandler.swift */,
+				E48C60B7E7DA7B0727A201B5 /* PanelOriginalSection.swift */,
+				522153BB98FB0E7695CE911A /* PanelResultHeader.swift */,
+				94B3B09FB0F57C3BFBB6894D /* PanelDictionaryCardView.swift */,
+				B0A6E6AE1A7F12C50646AF29 /* PanelResultActionBar.swift */,
+			);
+			path = Panel;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000063 /* HintBar */ = {
+			isa = PBXGroup;
+			children = (
+				1A00000000000000000000C8 /* SelectionGestureRecognizer.swift */,
+				1A00000000000000000000C9 /* MouseGestureMonitor.swift */,
+				1A00000000000000000000CA /* HintBarController.swift */,
+				1A00000000000000000000CB /* HintBarCoordinator.swift */,
+				1A00000000000000000000CC /* HintBarGeometry.swift */,
+				1A00000000000000000000FD /* HintAction.swift */,
+			);
+			path = HintBar;
+			sourceTree = "<group>";
+		};
+		6800000000000000000000C1 /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				6800000000000000000000A5 /* FavoriteStore.swift */,
+				6800000000000000000000A6 /* FavoritesWindow.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+		D1C700000000000000000010 /* Dictionary */ = {
+			isa = PBXGroup;
+			children = (
+				D1C700000000000000000002 /* LocalDictionary.swift */,
+				D1C700000000000000000012 /* CompressedCoreDictionary.swift */,
+				D1C700000000000000000014 /* LocalDictionaryFormatting.swift */,
+				D1C700000000000000000008 /* LocalDictionaryCoordinator.swift */,
+			);
+			path = Dictionary;
+			sourceTree = "<group>";
+		};
+		6800000000000000000000C2 /* InputTranslation */ = {
+			isa = PBXGroup;
+			children = (
+				6800000000000000000000A7 /* InputTranslationController.swift */,
+				6800000000000000000000A8 /* InputTranslationView.swift */,
+				B0B100000000000000000004 /* InputCapsulePresentation.swift */,
+				B0B100000000000000000006 /* InputCapsuleResultView.swift */,
+			);
+			path = InputTranslation;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000152 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000150 /* DesignTokens.swift */,
+				C0DE00000000000000000030 /* AppAppearance.swift */,
+				1A0000000000000000000189 /* StreamingWaitLabel.swift */,
+				1A0000000000000000000191 /* OpticalSurface.swift */,
+				B0B100000000000000000002 /* OpticalTextEditor.swift */,
+				1A0000000000000000000187 /* PanelControlStyle.swift */,
+				6800000000000000000000A1 /* SettingsControls.swift */,
+				6800000000000000000000A2 /* FloatingPanel.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		1A00000000000000000000FB /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				1A00000000000000000000F2 /* PermissionCoordinator.swift */,
+				1A00000000000000000000F4 /* OnboardingWindowController.swift */,
+				1A00000000000000000000F6 /* PermissionGuideView.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000132 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000130 /* AppIcon.icns */,
+				1A0000000000000000000133 /* AppIcon.png */,
+				D1C700000000000000000004 /* ecdict-core.gdict */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000004 /* Glance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A000000000000000000000E /* Build configuration list for PBXNativeTarget "Glance" */;
+			buildPhases = (
+				1A0000000000000000000008 /* Sources */,
+				1A0000000000000000000009 /* Frameworks */,
+				1A000000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Glance;
+			productName = Glance;
+			productReference = 1A0000000000000000000006 /* Glance.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1A0000000000000000000005 /* GlanceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000011 /* Build configuration list for PBXNativeTarget "GlanceTests" */;
+			buildPhases = (
+				1A000000000000000000000B /* Sources */,
+				1A000000000000000000000C /* Frameworks */,
+				1A000000000000000000000D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1A000000000000000000001A /* PBXTargetDependency */,
+			);
+			name = GlanceTests;
+			productName = GlanceTests;
+			productReference = 1A0000000000000000000007 /* GlanceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 1A0000000000000000000014 /* Build configuration list for PBXProject "Glance" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000002;
+			productRefGroup = 1A0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000004 /* Glance */,
+				1A0000000000000000000005 /* GlanceTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A000000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000131 /* AppIcon.icns in Resources */,
+				D1C700000000000000000003 /* ecdict-core.gdict in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A000000000000000000000D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0DE00000000000000000043 /* StreamExecution.swift in Sources */,
+				1A0000000000000000000021 /* GlanceApp.swift in Sources */,
+				1A0000000000000000000022 /* MenuContent.swift in Sources */,
+				1A0000000000000000000023 /* SettingsView.swift in Sources */,
+				D40000000000000000000002 /* SettingsSession.swift in Sources */,
+				C0DE00000000000000000051 /* SettingsNavigationRail.swift in Sources */,
+				C0DE00000000000000000006 /* ProviderSettingsView.swift in Sources */,
+				C0DE00000000000000000005 /* ProviderEditorState.swift in Sources */,
+				1A0000000000000000000020 /* AppState.swift in Sources */,
+				1A0000000000000000000048 /* SettingsStore.swift in Sources */,
+				1A0000000000000000000040 /* LLMSettings.swift in Sources */,
+				1A0000000000000000000041 /* LLMError.swift in Sources */,
+				1A0000000000000000000042 /* SSEParser.swift in Sources */,
+				1A0000000000000000000043 /* SSETransport.swift in Sources */,
+				1A0000000000000000000044 /* OpenAIStreamClient.swift in Sources */,
+				D30000000000000000000002 /* LRUCache.swift in Sources */,
+				D30000000000000000000004 /* ThinkingPolicy.swift in Sources */,
+				1A0000000000000000000045 /* AnthropicStreamClient.swift in Sources */,
+				1A0000000000000000000046 /* TranslationService.swift in Sources */,
+				1A0000000000000000000174 /* GlossarySelection.swift in Sources */,
+				1A0000000000000000000176 /* MarkdownProse.swift in Sources */,
+				1A000000000000000000017C /* APIProtocol.swift in Sources */,
+				1A000000000000000000017E /* ProviderProfile.swift in Sources */,
+				1A0000000000000000000180 /* Languages.swift in Sources */,
+				1A0000000000000000000182 /* LocalLanguageDetector.swift in Sources */,
+				1A0000000000000000000184 /* ReadingTextSize.swift in Sources */,
+				1A0000000000000000000186 /* Glossary.swift in Sources */,
+				1A0000000000000000000047 /* KeychainStore.swift in Sources */,
+				1A0000000000000000000090 /* Hotkey.swift in Sources */,
+				1A0000000000000000000091 /* HotkeyCenter.swift in Sources */,
+				1A0000000000000000000092 /* CaptureModels.swift in Sources */,
+				A6C4A1000000000000000002 /* AccessibilityCaptureRequest.swift in Sources */,
+				1A000000000000000000011D /* CaptureCoordinator.swift in Sources */,
+				1A0000000000000000000123 /* ScreenshotCoordinator.swift in Sources */,
+				1A0000000000000000000168 /* IntentArbiter.swift in Sources */,
+				1A000000000000000000016E /* CommandKeyTap.swift in Sources */,
+				1A0000000000000000000170 /* TextReplacer.swift in Sources */,
+				1A0000000000000000000125 /* RegionSelectWindowController.swift in Sources */,
+				1A0000000000000000000127 /* ScreenCaptureKitCapturer.swift in Sources */,
+				A11400000000000000000001 /* ScreenshotTextRecognizer.swift in Sources */,
+				1A0000000000000000000094 /* AccessibilityCapturer.swift in Sources */,
+				C07500000000000000000001 /* AXCaptureExecutor.swift in Sources */,
+				1A0000000000000000000095 /* ForcedCapturer.swift in Sources */,
+				1A0000000000000000000096 /* CaptureResultPanel.swift in Sources */,
+				1A0000000000000000000097 /* HotkeyCoordinator.swift in Sources */,
+				1A0000000000000000000098 /* HotkeyRecorder.swift in Sources */,
+				1A0000000000000000000099 /* ClipboardVault.swift in Sources */,
+				C0DE00000000000000000011 /* ClipboardLoanAccess.swift in Sources */,
+				1A00000000000000000000A3 /* TranslationSession.swift in Sources */,
+				1A00000000000000000000A4 /* TranslationPanel.swift in Sources */,
+				C0DE00000000000000000001 /* PanelScrollFollow.swift in Sources */,
+				1A00000000000000000000A5 /* PanelGeometry.swift in Sources */,
+				1A0000000000000000000136 /* PanelSizingModule.swift in Sources */,
+				6800000000000000000000B3 /* PanelSpeechController.swift in Sources */,
+				6800000000000000000000B4 /* TranslationPanelView.swift in Sources */,
+				A11400000000000000000003 /* TranslationPanelChrome.swift in Sources */,
+				6800000000000000000000B5 /* FavoriteStore.swift in Sources */,
+				6800000000000000000000B6 /* FavoritesWindow.swift in Sources */,
+				6800000000000000000000B7 /* InputTranslationController.swift in Sources */,
+				6800000000000000000000B8 /* InputTranslationView.swift in Sources */,
+				1A0000000000000000000154 /* PanelPresentation.swift in Sources */,
+				1A0000000000000000000157 /* ReadEligibility.swift in Sources */,
+				1A000000000000000000015B /* PanelAssembly.swift in Sources */,
+				C0DE00000000000000000013 /* PanelReplacementModule.swift in Sources */,
+				C0DE00000000000000000017 /* PanelExecutionModule.swift in Sources */,
+				1A0000000000000000000163 /* TargetResolution.swift in Sources */,
+				1A0000000000000000000151 /* DesignTokens.swift in Sources */,
+				C0DE00000000000000000031 /* AppAppearance.swift in Sources */,
+				1A0000000000000000000188 /* PanelControlStyle.swift in Sources */,
+				1A0000000000000000000190 /* StreamingWaitLabel.swift in Sources */,
+				1A0000000000000000000192 /* OpticalSurface.swift in Sources */,
+				6800000000000000000000B1 /* SettingsControls.swift in Sources */,
+				6800000000000000000000B2 /* FloatingPanel.swift in Sources */,
+				1A00000000000000000000A8 /* SelectionGestureRecognizer.swift in Sources */,
+				1A00000000000000000000A9 /* MouseGestureMonitor.swift in Sources */,
+				1A00000000000000000000AA /* HintBarController.swift in Sources */,
+				1A00000000000000000000AB /* HintBarCoordinator.swift in Sources */,
+				1A00000000000000000000AC /* HintBarGeometry.swift in Sources */,
+				1A00000000000000000000FC /* HintAction.swift in Sources */,
+				1A00000000000000000000FE /* PanelMarkdown.swift in Sources */,
+				1A0000000000000000000117 /* PanelKeyRouting.swift in Sources */,
+				1A0000000000000000000102 /* FirstTokenLatency.swift in Sources */,
+				1A0000000000000000000106 /* ConnectionPreWarmer.swift in Sources */,
+				1A0000000000000000000111 /* SharedNetworkSession.swift in Sources */,
+				1A00000000000000000000F1 /* PermissionCoordinator.swift in Sources */,
+				1A00000000000000000000F3 /* OnboardingWindowController.swift in Sources */,
+				1A00000000000000000000F5 /* PermissionGuideView.swift in Sources */,
+				1A0000000000000000000118 /* LoginItemCoordinator.swift in Sources */,
+				F01000000000000000000001 /* FollowUpSeed.swift in Sources */,
+				F01000000000000000000002 /* FollowUpSession.swift in Sources */,
+				F01000000000000000000003 /* FollowUpWindow.swift in Sources */,
+				F01000000000000000000004 /* FollowUpWindowView.swift in Sources */,
+				F01000000000000000000009 /* FollowUpBudget.swift in Sources */,
+				D1C700000000000000000001 /* LocalDictionary.swift in Sources */,
+				D1C700000000000000000011 /* CompressedCoreDictionary.swift in Sources */,
+				D1C700000000000000000013 /* LocalDictionaryFormatting.swift in Sources */,
+				D1C700000000000000000007 /* LocalDictionaryCoordinator.swift in Sources */,
+				F255706653888CB9EC4AABAF /* RegionGeometry.swift in Sources */,
+				EFA20A16F2B6E8090F2F92F6 /* RegionSelectionSession.swift in Sources */,
+				993061B8EBE16EFDB2DCE069 /* RegionSelectOverlayView.swift in Sources */,
+				3C7E46A12B72DA20D5DF2CE6 /* PanelFrameGestureHandler.swift in Sources */,
+				EDDFA6D95CEACD2A1FE95E96 /* PanelOriginalSection.swift in Sources */,
+				F8DDF17BC4092544E1631660 /* PanelResultHeader.swift in Sources */,
+				C468D42360A47E03D92E81B9 /* PanelDictionaryCardView.swift in Sources */,
+				716353C8F0DFE3933EEF7DFC /* PanelResultActionBar.swift in Sources */,
+				96CE800776E7D5741D92CDA1 /* FollowUpReadingScrollCoordinator.swift in Sources */,
+				1B4C9172FC0245CAAA2C5CD1 /* FollowUpTurnView.swift in Sources */,
+				01292464C51856B70305148A /* GeneralSettingsView.swift in Sources */,
+				87AF9424EE5601ACEE544EE3 /* ShortcutsSettingsView.swift in Sources */,
+				2E1CDD5A25A66F96C2D7510C /* TranslationSettingsView.swift in Sources */,
+				2A08A32D1427FF5B79CA3091 /* CustomActionsSettingsView.swift in Sources */,
+				B1C97FB200817DA918FC55FA /* GlossarySettingsView.swift in Sources */,
+				1A0000000000000000000F11 /* GlanceDiagnostics.swift in Sources */,
+				1A0000000000000000000F13 /* SettingsRecordCodec.swift in Sources */,
+				B0B100000000000000000001 /* OpticalTextEditor.swift in Sources */,
+				B0B100000000000000000003 /* InputCapsulePresentation.swift in Sources */,
+				B0B100000000000000000005 /* InputCapsuleResultView.swift in Sources */,
+				B0B100000000000000000007 /* FollowUpSourcePresentation.swift in Sources */,
+				B0B100000000000000000009 /* FollowUpSourceViews.swift in Sources */,
+				D10000000000000000000002 /* TranslationEngineModels.swift in Sources */,
+				D10000000000000000000004 /* SessionTranslationCache.swift in Sources */,
+				D10000000000000000000006 /* TranslationTiming.swift in Sources */,
+				D20000000000000000000002 /* SystemTranslationEngine.swift in Sources */,
+				D20000000000000000000008 /* SystemTranslationDownloadHost.swift in Sources */,
+				D20000000000000000000004 /* TranslationEngine.swift in Sources */,
+				D30000000000000000000006 /* SpeculativePrefetchStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A000000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7511E02C108C46199FC8F516 /* AXMessagingBudgetTests.swift in Sources */,
+				C0DE00000000000000000041 /* StreamExecutionTests.swift in Sources */,
+				1A0000000000000000000024 /* AppStateTests.swift in Sources */,
+				1A0000000000000000000070 /* URLProtocolStub.swift in Sources */,
+				1A0000000000000000000071 /* SSEParserTests.swift in Sources */,
+				1A0000000000000000000072 /* OpenAIStreamClientTests.swift in Sources */,
+				1A0000000000000000000073 /* AnthropicStreamClientTests.swift in Sources */,
+				1A0000000000000000000074 /* LLMSettingsTests.swift in Sources */,
+				1A0000000000000000000075 /* TranslationServiceTests.swift in Sources */,
+				1A0000000000000000000076 /* KeychainStoreTests.swift in Sources */,
+				1A0000000000000000000077 /* SettingsStoreTests.swift in Sources */,
+				A11400000000000000000005 /* AppAppearanceTests.swift in Sources */,
+				A11400000000000000000007 /* SettingsStoreProviderTests.swift in Sources */,
+				C0DE00000000000000000009 /* ProviderEditorStateTests.swift in Sources */,
+				A11400000000000000000009 /* SettingsWindowViewTests.swift in Sources */,
+				A1140000000000000000000B /* SettingsDropdownTests.swift in Sources */,
+				1A00000000000000000000A0 /* HotkeyTests.swift in Sources */,
+				1A00000000000000000000A1 /* CapturePipelineTests.swift in Sources */,
+				1A000000000000000000011F /* CaptureCoordinatorTests.swift in Sources */,
+				1A0000000000000000000121 /* HotkeyCoordinatorTests.swift in Sources */,
+				1A0000000000000000000129 /* ScreenshotCoordinatorTests.swift in Sources */,
+				1A000000000000000000016A /* IntentArbiterTests.swift in Sources */,
+				1A000000000000000000016C /* IntentArbiterCrossPathTests.swift in Sources */,
+				1A0000000000000000000172 /* TextReplacerTests.swift in Sources */,
+				1A0000000000000000000178 /* GlossarySelectionTests.swift in Sources */,
+				1A000000000000000000017A /* MarkdownProseTests.swift in Sources */,
+				1A0000000000000000000141 /* RegionClampTests.swift in Sources */,
+				1A000000000000000000012B /* TranslationPanelLifecycleTests.swift in Sources */,
+				A11400000000000000000013 /* TranslationPanelScreenshotTests.swift in Sources */,
+				1A000000000000000000012F /* TranslationPanelResizeTests.swift in Sources */,
+				1A0000000000000000000137 /* PanelSizingModuleTests.swift in Sources */,
+				6800000000000000000000E1 /* PanelSpeechControllerTests.swift in Sources */,
+				6800000000000000000000E2 /* FavoritesTests.swift in Sources */,
+				6800000000000000000000E3 /* InputTranslationTests.swift in Sources */,
+				1A0000000000000000000156 /* PanelPresentationTests.swift in Sources */,
+				A1140000000000000000000D /* PanelDictionaryPresentationTests.swift in Sources */,
+				C0DE00000000000000000015 /* PanelReplacementModuleTests.swift in Sources */,
+				C0DE00000000000000000019 /* PanelExecutionModuleTests.swift in Sources */,
+				1A0000000000000000000159 /* ReadEligibilityTests.swift in Sources */,
+				1A000000000000000000015D /* PanelEntryTests.swift in Sources */,
+				1A0000000000000000000165 /* TargetResolutionTests.swift in Sources */,
+				1A0000000000000000000139 /* CaptureResultPanelTests.swift in Sources */,
+				F01000000000000000000005 /* FollowUpSessionTests.swift in Sources */,
+				F01000000000000000000006 /* FollowUpProtocolTests.swift in Sources */,
+				F01000000000000000000007 /* FollowUpEntryTests.swift in Sources */,
+				F01000000000000000000008 /* FollowUpWindowTests.swift in Sources */,
+				1A00000000000000000000A2 /* ClipboardVaultTests.swift in Sources */,
+				1A00000000000000000000A6 /* TranslationSessionTests.swift in Sources */,
+				A1140000000000000000000F /* ScreenshotTextRecognizerTests.swift in Sources */,
+				A11400000000000000000011 /* TranslationSessionDictionaryTests.swift in Sources */,
+				1A00000000000000000000A7 /* PanelGeometryTests.swift in Sources */,
+				C0DE00000000000000000003 /* PanelScrollFollowTests.swift in Sources */,
+				1A0000000000000000000064 /* SelectionGestureRecognizerTests.swift in Sources */,
+				1A0000000000000000000065 /* HintBarGeometryTests.swift in Sources */,
+				1A0000000000000000000066 /* HintBarCoordinatorTests.swift in Sources */,
+				1A000000000000000000012D /* HintBarControllerTests.swift in Sources */,
+				1A0000000000000000000067 /* XCTestCase+WaitUntil.swift in Sources */,
+				1A000000000000000000013A /* XCTestCase+SoleInstanceGuard.swift in Sources */,
+				1A0000000000000000000143 /* CaptureTimingTests.swift in Sources */,
+				1A0000000000000000000100 /* PanelMarkdownTests.swift in Sources */,
+				1A0000000000000000000104 /* FirstTokenLatencyTests.swift in Sources */,
+				1A0000000000000000000108 /* ConnectionPreWarmerTests.swift in Sources */,
+				1A0000000000000000000113 /* AccessibilityTreeGateTests.swift in Sources */,
+				D720B18F8C004132A679D802 /* AccessibilitySelectionReaderTests.swift in Sources */,
+				1A0000000000000000000115 /* PanelKeyRoutingTests.swift in Sources */,
+				1A00000000000000000000F7 /* PermissionCoordinatorTests.swift in Sources */,
+				1A00000000000000000000F9 /* OnboardingWindowTests.swift in Sources */,
+				1A000000000000000000011A /* LoginItemCoordinatorTests.swift in Sources */,
+				D1C700000000000000000005 /* LocalDictionaryTests.swift in Sources */,
+				890D5000FA522EF8791D473E /* RegionSelectWindowControllerTests.swift in Sources */,
+				6E444D8A739794363FCC84BE /* FollowUpInterruptionTests.swift in Sources */,
+				5A42C9E2D4A3D88DF9198FCE /* ScreenshotCoordinatorIntegrationTests.swift in Sources */,
+				BFCA66B2CC27899E821119B4 /* TranslationPanelTransitionTests.swift in Sources */,
+				CD8DA7D9FE9D545FEA21E438 /* TextReplacerBlindAndGuardTests.swift in Sources */,
+				8E8FA38B86CB3BC73AB72D7E /* SettingsNavigationRailTests.swift in Sources */,
+				B0B10000000000000000000B /* OpticalScaffoldTests.swift in Sources */,
+				B0B10000000000000000000D /* InputCapsulePolicyTests.swift in Sources */,
+				B0B10000000000000000000F /* FollowUpPolicyTests.swift in Sources */,
+				D10000000000000000000008 /* SessionTranslationCacheTests.swift in Sources */,
+				D20000000000000000000006 /* TranslationEngineTests.swift in Sources */,
+				D40000000000000000000004 /* SettingsSessionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1A000000000000000000001A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1A0000000000000000000004 /* Glance */;
+			targetProxy = 1A0000000000000000000019 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A000000000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A0000000000000000000F02 /* Signing.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Glance.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 56;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lin.Glance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A0000000000000000000F02 /* Signing.xcconfig */;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_ENTITLEMENTS = Config/Glance.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 56;
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LLVM_LTO = YES_THIN;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lin.Glance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				STRIP_SWIFT_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		1A0000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A0000000000000000000F02 /* Signing.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lin.GlanceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Glance.app/Contents/MacOS/Glance";
+			};
+			name = Debug;
+		};
+		1A0000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A0000000000000000000F02 /* Signing.xcconfig */;
+			buildSettings = {
+				ARCHS = arm64;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CURRENT_PROJECT_VERSION = 56;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lin.GlanceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Glance.app/Contents/MacOS/Glance";
+			};
+			name = Release;
+		};
+		1A0000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_NS_ASSERTIONS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A0000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A000000000000000000000E /* Build configuration list for PBXNativeTarget "Glance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000F /* Debug */,
+				1A0000000000000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000011 /* Build configuration list for PBXNativeTarget "GlanceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000012 /* Debug */,
+				1A0000000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000014 /* Build configuration list for PBXProject "Glance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000015 /* Debug */,
+				1A0000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000001 /* Project object */;
+}

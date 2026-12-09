@@ -1,0 +1,4 @@
+// Copy this file to Config/LocalSigning.xcconfig (gitignored) to sign with your Apple Developer team:
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development
+DEVELOPMENT_TEAM = YOUR_TEAM_ID

@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: macos-26
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Run static guardrails & script checks
+        run: |
+          ./scripts/check-glossary.sh
+          bash -n scripts/test.sh scripts/check-glossary.sh scripts/release.sh
+          python3 -B -m py_compile scripts/measure-capture-responsiveness.py scripts/build-core-dictionary.py scripts/pack-core-dictionary.py
+
+      - name: Verify Release build (strict concurrency, unsigned)
+        run: |
+          xcodebuild \
+            -project Glance.xcodeproj \
+            -scheme Glance \
+            -configuration Release \
+            -destination 'platform=macOS,arch=arm64' \
+            -derivedDataPath "${RUNNER_TEMP}/Glance-CI" \
+            build \
+            SWIFT_STRICT_CONCURRENCY=complete \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            DEVELOPMENT_TEAM=""
+
+      - name: Run test suite
+        env:
+          CI: "true"
+          NONINTERACTIVE: "1"
+          GLANCE_DERIVED_DATA: "${{ runner.temp }}/Glance-CI"
+        run: |
+          xcodebuild test \
+            -quiet \
+            -project Glance.xcodeproj \
+            -scheme Glance \
+            -destination 'platform=macOS,arch=arm64' \
+            -parallel-testing-enabled NO \
+            -derivedDataPath "${GLANCE_DERIVED_DATA}" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            DEVELOPMENT_TEAM=""
